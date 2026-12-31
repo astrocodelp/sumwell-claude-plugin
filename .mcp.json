@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sumwell": {
+      "type": "http",
+      "url": "https://mcp.sumwell.finance/mcp"
+    }
+  }
+}

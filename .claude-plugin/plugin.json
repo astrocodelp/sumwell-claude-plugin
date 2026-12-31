@@ -1,0 +1,13 @@
+{
+  "name": "sumwell",
+  "displayName": "Sumwell",
+  "version": "1.0.0",
+  "description": "Make checked trial balance reviews and bank reconciliations in Sumwell, and prepare draft entries, for an accountant to review.",
+  "author": {
+    "name": "Astro Code",
+    "url": "https://sumwell.finance"
+  },
+  "homepage": "https://sumwell.finance/en",
+  "privacyPolicyUrl": "https://sumwell.finance/en/privacy",
+  "license": "MIT"
+}
